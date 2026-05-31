@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday SiDHu 🎂</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="scene">
+    <div class="stars"></div>
+    <div class="stars stars--mid"></div>
+    <div class="stars stars--soft"></div>
+    <div class="nebula"></div>
+    <canvas id="cursorSparkles"></canvas>
+  </div>
+
+  <main class="page page--front active" id="frontPage">
+    <div class="hero-card">
+      <span class="date-pill">02 / 27</span>
+      <h1 class="page-title">Happy Birthday <span>SiDHu</span> 🎂</h1>
+      <p class="page-subtitle">A special surprise awaits you…</p>
+
+      <div class="hero-actions">
+        <button class="btn btn--magic" id="openButton">Open the Secret ✨</button>
+        <button class="btn btn--music" id="musicButton" aria-pressed="false">Play Dreamy Music 🎵</button>
+        <button class="btn btn--secret" id="secretButton">Secret Wish ✨</button>
+      </div>
+
+      <div class="gift-card" id="giftCard" aria-label="magical gift box">
+        <div class="gift-top"></div>
+        <div class="gift-body">
+          <span class="gift-glow"></span>
+          <span class="gift-sparkle gift-sparkle--1"></span>
+          <span class="gift-sparkle gift-sparkle--2"></span>
+        </div>
+      </div>
+
+      <div class="hint-text">Tap the secret wish button to unlock an extra birthday sparkle.</div>
+      <p class="secret-message" id="secretMessage">A special hidden wish is waiting...</p>
+    </div>
+  </main>
+
+  <main class="page page--surprise" id="surprisePage" aria-hidden="true">
+    <div class="surprise-topper"></div>
+    <div class="balloon balloon--one"></div>
+    <div class="balloon balloon--two"></div>
+    <div class="balloon balloon--three"></div>
+
+    <section class="surprise-card">
+      <button type="button" class="secret-star" id="secretStar" title="Secret easter egg">⭐</button>
+      <div class="surprise-heading">Happy Birthday <span>SiDHu</span> 💖</div>
+      <div class="wish-card">
+        <p class="wish-intro">You are one of the most special souls.</p>
+        <p class="wish-text" id="typedText"></p>
+      </div>
+
+      <div class="cake-card">
+        <div class="cake-layer cake-layer--base"></div>
+        <div class="cake-layer cake-layer--middle"></div>
+        <div class="cake-layer cake-layer--top"></div>
+        <div class="candle flame"></div>
+        <div class="candle stick"></div>
+      </div>
+
+      <button class="btn btn--back" id="backButton">Back to Magic 🌙</button>
+      <button class="btn btn--magic" id="openLetter">Open Letter ✉️</button>
+      <p class="easter-egg" id="easterEggMessage"></p>
+    </section>
+  </main>
+
+  <main class="page page--letter" id="letterPage" aria-hidden="true">
+    <section class="letter-card">
+      <div class="letter-paper">
+        <img src="photo1.jpg.jpg" class="letter-photo" alt="SiDHu portrait">
+        <header class="letter-header">A Letter for <span>SiDHu</span></header>
+        <article class="letter-content">
+          <p>Dear SiDHu,</p>
+
+          <p>On this quiet morning I found myself thinking about the small moments that make life glow — the jokes
+            shared,
+            the late-night conversations, the quiet support you give without ever asking for anything in return. You
+            have
+            a way of making ordinary days feel like a secret kind of celebration.</p>
+
+          <p>Today I hope the world gives back a fraction of the kindness you pour into it. May you find gentle
+            surprises
+            that make you laugh, rooms full of warmth, and new memories that wrap around your heart like a favorite
+            blanket. Keep chasing light, keep carrying that beautiful open-heartedness — you are more loved than you
+            know.</p>
+
+          <p>Hold this small letter as a reminder that someone is quietly cheering for you, today and always. Happy
+            birthday, and may every candle you blow bring a wish come true.</p>
+
+          <p class="letter-sign">With love,</p>
+          <p class="letter-sign name">— Aarushi ✨</p>
+        </article>
+
+        <div class="letter-actions">
+          <button class="btn btn--back" id="backToSurprise">Back to Wishes 🌟</button>
+          <button class="btn btn--magic" id="foldButton">Fold/Unfold ✂️</button>
+          <button class="btn btn--music" id="printButton">Download / Print ✉️</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
